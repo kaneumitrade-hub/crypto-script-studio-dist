@@ -22,7 +22,7 @@
 手動で入れる場合:
 
 ```
-npm install https://github.com/kaneumitrade-hub/crypto-script-studio-dist/releases/download/v1.0.4/crypto-script-studio-1.0.4.tgz
+npm install https://github.com/kaneumitrade-hub/crypto-script-studio-dist/releases/download/v1.0.5/crypto-script-studio-1.0.5.tgz
 ```
 
 Node.js 20.12 以上が必要です。PDF生成に Chromium を使うため、初回のみ以下が要ります。
