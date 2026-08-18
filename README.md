@@ -5,7 +5,7 @@
 
 ## これは何か
 
-台本制作の道具立て（13ツール）を MCP として提供します。
+台本制作の道具立て（14ツール）を MCP として提供します。
 
 - 相場データ取得（Binance / CoinGecko）
 - テクニカル分析（サポレジ検出・移動平均・RSI）
@@ -22,7 +22,7 @@
 手動で入れる場合:
 
 ```
-npm install https://github.com/kaneumitrade-hub/crypto-script-studio-dist/releases/download/v1.0.5/crypto-script-studio-1.0.5.tgz
+npm install https://github.com/kaneumitrade-hub/crypto-script-studio-dist/releases/download/v1.0.6/crypto-script-studio-1.0.6.tgz
 ```
 
 Node.js 20.12 以上が必要です。PDF生成に Chromium を使うため、初回のみ以下が要ります。
